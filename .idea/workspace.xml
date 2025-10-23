@@ -4,22 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dd2161ac-d04d-45d5-ad6a-89592b340ad9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab07_GetLoopy.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/countingloops.java" afterDir="false" />
+    <list default="true" id="dd2161ac-d04d-45d5-ad6a-89592b340ad9" name="Changes" comment="getty loop">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
@@ -32,6 +40,9 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.DieRoller.executor": "Run",
+    "Application.NestedLoops.executor": "Run",
+    "Application.countingloops.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
@@ -59,11 +70,72 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1761259043661</updated>
-      <workItem from="1761259044967" duration="336000" />
+      <workItem from="1761259044967" duration="2408000" />
     </task>
+    <task id="LOCAL-00001" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761261004448</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761261004448</updated>
+    </task>
+    <task id="LOCAL-00002" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761261014255</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761261014255</updated>
+    </task>
+    <task id="LOCAL-00003" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761262133662</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761262133663</updated>
+    </task>
+    <task id="LOCAL-00004" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761262191146</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1761262191146</updated>
+    </task>
+    <task id="LOCAL-00005" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761262196558</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1761262196558</updated>
+    </task>
+    <task id="LOCAL-00006" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761262312885</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1761262312886</updated>
+    </task>
+    <task id="LOCAL-00007" summary="getty loop">
+      <option name="closed" value="true" />
+      <created>1761262340619</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1761262340619</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="getty loop" />
+    <option name="LAST_COMMIT_MESSAGE" value="getty loop" />
   </component>
 </project>
